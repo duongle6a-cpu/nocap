@@ -1,0 +1,6 @@
+{
+  "name": "Kỳ Đài Arcade",
+  "description": "Nền tảng game bàn cờ và giải trí đa người chơi thời gian thực: Oẳn Tù Xì, Cờ Caro, Ô Ăn Quan, Cờ Vua và Vẽ & Đoán Chữ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
